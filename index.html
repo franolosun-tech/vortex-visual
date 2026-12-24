@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Vortex Visual · Diseño gráfico y sublimación en Venezuela</title>
+<meta name="claude:search" content="Sitio web de Vortex Visual, un estudio de diseño gráfico y sublimación con envíos a toda Venezuela. Abre en la vista de diseño gráfico, con paquetes de logo e identidad de marca, y un botón arriba cambia a la vista de sublimación. Se ven tazas, franelas, gorras, llaveros y termos con precios al por mayor, colecciones de diseños, plantillas conmemorativas con fotos, cotización de material POP y paquetes de identidad gráfica. Incluye carrito con precios en euros y una sección de pagos con Pago Móvil y Binance Pay. Parecido a una tienda en línea de productos personalizados.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f5fb;--card:#fff;--tx:#17142b;--mut:#625e7d;--line:#e2dff0;--a:#7c3aed;--b:#06b6d4;--hd:#f6f5fbee;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0b14;--card:#14141f;--tx:#f1effb;--mut:#a29fc0;--line:#26253a;--a:#a78bfa;--b:#22d3ee;--hd:#0b0b14ee}}
+:root[data-theme="dark"]{--bg:#0b0b14;--card:#14141f;--tx:#f1effb;--mut:#a29fc0;--line:#26253a;--a:#a78bfa;--b:#22d3ee;--hd:#0b0b14ee}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hd);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--hd);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:14px;padding:10px 16px}
+.logo{font-weight:800;letter-spacing:.5px;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
+nav{display:flex;gap:14px;overflow-x:auto;flex:1;scrollbar-width:none}
+nav a{color:var(--mut);text-decoration:none;font-size:14px;white-space:nowrap}
+nav a:hover{color:var(--tx)}
+.cartbtn{border:0;border-radius:99px;padding:8px 14px;background:linear-gradient(90deg,var(--a),var(--b));color:#fff;font-weight:700;cursor:pointer;white-space:nowrap}
+section{max-width:1040px;margin:0 auto;padding:44px 16px}
+h1{font-size:clamp(30px,6vw,52px);line-height:1.1;margin:0 0 14px}
+h2{font-size:26px;margin:0 0 6px}
+.sub{color:var(--mut);margin:0 0 22px}
+.hero{padding-top:56px}
+.hero p{font-size:18px;color:var(--mut);max-width:620px}
+.btn{display:inline-block;border:0;border-radius:12px;padding:12px 20px;font:inherit;font-weight:700;cursor:pointer;text-decoration:none;color:#fff;background:linear-gradient(90deg,var(--a),var(--b))}
+.btn.alt{background:transparent;color:var(--tx);border:1px solid var(--line)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
+.tile{display:block;text-decoration:none;color:var(--tx)}
+.tile b{display:block;font-size:17px}.tile span{color:var(--mut);font-size:13px}
+.ph{height:120px;border-radius:12px;display:grid;place-items:center;font-size:44px;margin-bottom:10px;background:linear-gradient(135deg,var(--c1,#7c3aed),var(--c2,#06b6d4))}
+.price{font-size:22px;font-weight:800}.small{font-size:12px;color:var(--mut)}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.pill{border:1px solid var(--line);background:var(--card);color:var(--tx);border-radius:99px;padding:8px 14px;cursor:pointer;font:inherit;font-size:14px}
+.pill.on{background:linear-gradient(90deg,var(--a),var(--b));color:#fff;border-color:transparent}
+label{display:block;font-size:13px;color:var(--mut);margin:10px 0 4px}
+input,select,textarea{width:100%;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--tx);font:inherit}
+.two{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+.pkg h3{margin:6px 0}.pkg ul{padding-left:18px;color:var(--mut);margin:8px 0 12px}
+.big{font-size:34px;font-weight:800}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:30px 16px 40px;border-top:1px solid var(--line)}
+#drawer{position:fixed;inset:0;z-index:20;display:none;background:#0008}
+#drawer.open{display:block}
+#panel{position:absolute;right:0;top:0;bottom:0;width:min(420px,100%);background:var(--card);padding:calc(16px + env(safe-area-inset-top,0px)) 16px calc(16px + env(safe-area-inset-bottom,0px));overflow-y:auto}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid var(--line)}
+.qty button{width:28px;height:28px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--tx);cursor:pointer}
+.note{background:var(--bg);border:1px dashed var(--line);border-radius:10px;padding:10px;font-size:13px;color:var(--mut);margin-top:10px}
+.methods{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.tag{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:99px;border:1px solid var(--line);color:var(--mut);white-space:nowrap}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}
+.card-top h3{margin:0;font-size:20px}
+.prow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 11px;background:var(--bg);border:1px solid var(--line);border-radius:10px;margin-bottom:8px}
+.prow span{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut)}
+.prow b{font-variant-numeric:tabular-nums}
+.copy{border:1px solid var(--line);background:var(--card);color:var(--tx);border-radius:8px;padding:6px 10px;font:inherit;font-size:12px;font-weight:700;cursor:pointer;white-space:nowrap}
+.done{background:linear-gradient(90deg,var(--a),var(--b))!important;color:#fff!important;border-color:transparent!important}
+body{display:flex;flex-direction:column}
+section,header,footer{width:100%}
+header{flex-wrap:wrap}
+.cartbtn{margin-left:auto}
+body[data-mode="dis"] .onlysub,body[data-mode="sub"] .onlydis{display:none!important}
+body[data-mode="dis"] #pop{order:5}
+body[data-mode="dis"] #pagos{order:6}
+body[data-mode="dis"] footer{order:7}
+.seg{display:flex;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:3px}
+.seg button{border:0;background:transparent;color:var(--mut);border-radius:99px;padding:6px 12px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
+.seg button.on{background:linear-gradient(90deg,var(--a),var(--b));color:#fff}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 110px)}
+@media(max-width:760px){nav{order:3;flex:1 1 100%}}
+</style>
+</head>
+<body data-mode="dis">
+<header>
+  <span class="logo">VORTEX VISUAL</span>
+  <div class="seg"><button class="on" data-act="mode" data-m="dis">Diseño gráfico</button><button data-act="mode" data-m="sub">Sublimación</button></div>
+  <nav><a class="onlysub" href="#catalogo">Catálogo</a><a class="onlysub" href="#colecciones">Colecciones</a><a class="onlysub" href="#conmemorativos">Conmemorativos</a><a href="#pop">Material POP</a><a class="onlydis" href="#servicios">Diseño de marca</a><a href="#pagos">Pagos</a></nav>
+  <button class="cartbtn" data-act="open">Carrito (<span id="cnt">0</span>)</button>
+</header>
+
+<section class="hero">
+  <h1 class="onlydis">Diseño gráfico e identidad para marcas que quieren destacar</h1><h1 class="onlysub">Sublimación personalizada con envíos a toda Venezuela</h1>
+  <p class="onlydis">Logo, manual de marca y publicidad para tu negocio. Diseño pensado para que tu marca se vea profesional desde el primer día.</p><p class="onlysub">Llevamos tu diseño a tazas, franelas, gorras, llaveros y termos. Pedidos al por mayor y envíos a nivel nacional.</p>
+  <span class="onlydis"><a class="btn" href="#servicios">Ver paquetes</a> <a class="btn alt" href="#pop">Cotizar material POP</a></span><span class="onlysub"><a class="btn" href="#catalogo">Ver catálogo</a> <a class="btn alt" href="#colecciones">Ver colecciones</a></span>
+</section>
+
+<section style="padding-top:0">
+  <div class="grid" id="quick"></div>
+</section>
+
+<section id="catalogo" class="onlysub">
+  <h2>Catálogo</h2><p class="sub">Precios al por mayor en euros (€), con pedido mínimo por producto.</p>
+  <div class="grid" id="prods"></div>
+</section>
+
+<section id="colecciones" class="onlysub">
+  <h2>Colecciones</h2><p class="sub">Diseños listos. Elige cómo los quieres y en qué producto.</p>
+  <div class="pills" id="modos"></div>
+  <label>Producto base</label><select id="colprod"></select>
+  <div class="grid" id="designs" style="margin-top:14px"></div>
+</section>
+
+<section id="conmemorativos" class="onlysub">
+  <h2>Conmemorativos</h2><p class="sub">Elige una plantilla y selecciona tus fotos para montarlas en el diseño.</p>
+  <div class="grid" id="tpls"></div>
+  <div class="note">En esta versión las fotos se confirman por WhatsApp al enviar el pedido. La subida directa se conecta con el backend.</div>
+</section>
+
+<section id="pop">
+  <h2>Personalizado y material POP</h2><p class="sub">Cotización rápida. Solo para Venezuela.</p>
+  <form id="popf" class="card" onsubmit="return false">
+    <div class="two"><div><label>Nombre</label><input id="pn" required></div><div><label>Teléfono / WhatsApp</label><input id="pt" required></div></div>
+    <div class="two"><div><label>Estado</label><select id="pe"></select></div><div><label>Ciudad</label><input id="pc" required></div></div>
+    <div class="two"><div><label>RIF / CI (opcional)</label><input id="pr"></div><div><label>Tipo de material</label>
+      <select id="pm"><option>Pendón</option><option>Volantes</option><option>Stickers</option><option>Stand / exhibidor</option><option>Franelas / uniformes</option><option>Otro</option></select></div></div>
+    <div class="two"><div><label>Cantidad</label><input id="pq" type="number" min="1" value="50"></div><div><label>¿Tienes el arte listo?</label>
+      <select id="pa"><option>Sí, tengo el archivo</option><option>No, necesito diseño</option></select></div></div>
+    <label>Comentarios</label><textarea id="pk" rows="3"></textarea>
+    <p style="margin:14px 0 0"><button class="btn" data-act="pop">Pedir cotización</button></p>
+  </form>
+</section>
+
+<section id="servicios" class="onlydis">
+  <h2>Diseño e identidad gráfica</h2><p class="sub">Para que tu marca se vea profesional desde el primer día.</p>
+  <div class="grid" id="pkgs"></div>
+</section>
+
+<section id="pagos">
+  <h2>Pagos</h2><p class="sub">Paga por cualquiera de estos medios y luego envía tu comprobante por WhatsApp.</p>
+  <div class="methods">
+    <article class="card">
+      <div class="card-top"><h3>Pago Móvil</h3><span class="tag">Solo Venezuela</span></div>
+      <div class="prow"><div><span>Banco</span><b>Mercantil (0105)</b></div><button class="copy" type="button" data-copy="0105">Copiar</button></div>
+      <div class="prow"><div><span>Cédula</span><b>28.500.002</b></div><button class="copy" type="button" data-copy="28500002">Copiar</button></div>
+      <div class="prow"><div><span>Teléfono</span><b>04125011066</b></div><button class="copy" type="button" data-copy="04125011066">Copiar</button></div>
+      <button class="btn alt" style="width:100%" type="button" data-copy="Banco: Mercantil 0105 | CI: 28.500.002 | Tlf: 04125011066">Copiar todos los datos</button>
+    </article>
+    <article class="card">
+      <div class="card-top"><h3>Binance Pay</h3><span class="tag">USDT</span></div>
+      <div class="prow"><div><span>Usuario Binance</span><b>User-06379</b></div><button class="copy" type="button" data-copy="User-06379">Copiar</button></div>
+      <p class="small">Abre Binance Pay, busca el usuario y envía el monto en USDT. Verifica que el destinatario sea User-06379 antes de confirmar.</p>
+    </article>
+  </div>
+  <div class="card" style="margin-top:14px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap">
+    <div><b>¿Ya realizaste el pago?</b><div class="small">Envía el comprobante por WhatsApp para confirmar tu pedido.</div></div>
+    <a class="btn" id="wacomp" href="#pagos" target="_blank" rel="noopener">Enviar comprobante ↗</a>
+  </div>
+</section>
+
+<footer>© Vortex Visual · Diseño gráfico y sublimación · Venezuela</footer>
+
+<div id="drawer"><div id="panel">
+  <div class="row" style="border:0"><b style="font-size:20px">Tu pedido</b><button class="pill" data-act="close">Cerrar</button></div>
+  <div id="items"></div>
+  <div class="row"><b>Total</b><span id="tot"></span></div>
+  <label>Método de pago</label>
+  <select id="pay"><option value="pm">Pago Móvil (Bs.)</option><option value="bn">Binance (USDT)</option></select>
+  <div class="note" id="payinfo"></div>
+  <div class="two"><div><label>Nombre</label><input id="cn"></div><div><label>Teléfono</label><input id="ct"></div></div>
+  <div class="two"><div><label>Estado de envío</label><select id="ce"></select></div><div><label>Ciudad</label><input id="cc"></div></div>
+  <p><button class="btn" style="width:100%" data-act="send">Enviar pedido por WhatsApp</button></p>
+</div></div>
+
+<script>
+// ===== Datos (en la versión con backend vienen de la base de datos) =====
+var D = {
+                  // Precios en euros (€)
+  wa: "584125011066",          // tu WhatsApp con código de país, sin +
+  prods: [
+    {id:1,n:"Taza blanca 11 oz sublimada",e:"☕",p:4.55,min:6,c:["#06b6d4","#3b82f6"]},
+    {id:2,n:"Franela poliéster estampada",e:"👕",p:6.50,min:12,c:["#f59e0b","#ef4444"]},
+    {id:3,n:"Gorra trucker sublimada",e:"🧢",p:4.50,min:null,c:["#10b981","#06b6d4"]},
+    {id:4,n:"Llavero MDF sublimado",e:"🔑",p:2.60,min:20,c:["#7c3aed","#ec4899"]},
+    {id:5,n:"Termo personalizado",e:"🥤",p:11.50,min:6,c:["#6366f1","#a855f7"]},
+    
+    
+  ],
+  cols: [
+    {n:"Tropical",c:["#f59e0b","#ef4444"]},{n:"Galaxia",c:["#6366f1","#a855f7"]},
+    {n:"Minimal",c:["#64748b","#cbd5e1"]},{n:"Retro",c:["#ec4899","#f59e0b"]},
+    {n:"Naturaleza",c:["#16a34a","#84cc16"]},{n:"Neón",c:["#22d3ee","#d946ef"]}
+  ],
+  tpls: [{n:"Cumpleaños",e:"🎂",f:1},{n:"Graduación",e:"🎓",f:2},{n:"Aniversario",e:"💞",f:2}],
+  pkgs: [
+    {n:"Logo + manual básico",p:50,i:["Logo","Manual de marca básico (2 páginas)"]},
+    {n:"Logo + manual + Instagram",p:150,i:["Logo","Manual de marca","Assets para Instagram","Plantillas de Instagram"]},
+    {n:"Identidad gráfica completa",p:300,i:["Identidad gráfica completa","Manual de marca","Publicidad","Diseño de material POP"]}
+  ],
+  estados: ["Amazonas","Anzoátegui","Apure","Aragua","Barinas","Bolívar","Carabobo","Cojedes","Delta Amacuro","Distrito Capital","Falcón","Guárico","La Guaira","Lara","Mérida","Miranda","Monagas","Nueva Esparta","Portuguesa","Sucre","Táchira","Trujillo","Yaracuy","Zulia"],
+  pay: {
+    pm: "Pago Móvil: los datos están en la sección Pagos. El monto en Bs. te lo indicamos por WhatsApp al confirmar tu pedido.",
+    bn: "Binance (USDT): el usuario está en la sección Pagos. Te indicamos el equivalente en USD al confirmar y envías el comprobante.",
+    
+  }
+};
+var $ = function(s){return document.querySelector(s)};
+var eur = function(n){return "€" + n.toLocaleString("es-VE",{minimumFractionDigits:2,maximumFractionDigits:2})};
+
+var cart = [], modo = "revender";
+function setMode(m){ document.body.dataset.mode = m; document.querySelectorAll(".seg button").forEach(function(b){ b.classList.toggle("on", b.dataset.m === m) }); window.scrollTo(0,0); }
+
+// ===== Render =====
+$("#quick").innerHTML = [["#catalogo","🛍️","Catálogo","Tazas, franelas, gorras y más"],["#colecciones","🎨","Colecciones","Diseños listos"],["#conmemorativos","📸","Conmemorativos","Con tus fotos"],["#pop","📦","Material POP","Cotiza rápido"],["#servicios","✏️","Diseño de marca","Logo e identidad"],["#pagos","💳","Pagos","Pago Móvil y Binance"]]
+  .map(function(t){return '<a class="card tile '+(t[0]==="#servicios"?"onlydis":(t[0]==="#pop"||t[0]==="#pagos")?"":"onlysub")+'" href="'+t[0]+'"><div style="font-size:30px">'+t[1]+'</div><b>'+t[2]+'</b><span>'+t[3]+'</span></a>'}).join("");
+
+$("#prods").innerHTML = D.prods.map(function(p){
+  return '<div class="card"><div class="ph" style="--c1:'+p.c[0]+';--c2:'+p.c[1]+'">'+p.e+'</div><b>'+p.n+'</b>'+
+  '<div class="price">'+eur(p.p)+' <span class="small">c/u</span></div>'+
+  '<div class="small">'+(p.min?'Pedido mínimo: '+p.min+' unidades · lote desde '+eur(p.p*p.min):'Pedido mínimo por definir')+'</div>'+
+  '<p style="margin:10px 0 0"><button class="btn" data-act="addp" data-id="'+p.id+'">'+(p.min?"Agregar "+p.min+" uds":"Consultar mínimo")+'</button></p></div>';
+}).join("");
+
+$("#modos").innerHTML = '<button class="pill on" data-act="modo" data-m="revender">Para revender</button><button class="pill" data-act="modo" data-m="imprimir">Solo imprimir</button>';
+$("#colprod").innerHTML = D.prods.map(function(p){return '<option value="'+p.id+'">'+p.n+'</option>'}).join("");
+$("#designs").innerHTML = D.cols.map(function(c,i){
+  return '<div class="card"><div class="ph" style="--c1:'+c.c[0]+';--c2:'+c.c[1]+'">✦</div><b>'+c.n+'</b>'+
+  '<p style="margin:10px 0 0"><button class="btn" data-act="addd" data-i="'+i+'">Agregar</button></p></div>';
+}).join("");
+
+$("#tpls").innerHTML = D.tpls.map(function(t,i){
+  return '<div class="card"><div class="ph" style="--c1:#ec4899;--c2:#7c3aed">'+t.e+'</div><b>'+t.n+'</b><div class="small">Requiere '+t.f+' foto'+(t.f>1?'s':'')+'</div>'+
+  '<input type="file" accept="image/*" multiple id="f'+i+'" style="margin-top:8px">'+
+  '<p style="margin:10px 0 0"><button class="btn" data-act="addt" data-i="'+i+'">Agregar en taza</button></p></div>';
+}).join("");
+
+$("#pkgs").innerHTML = D.pkgs.map(function(k,i){
+  return '<div class="card pkg"><div class="big">'+eur(k.p)+'</div><h3>'+k.n+'</h3><ul>'+k.i.map(function(x){return '<li>'+x+'</li>'}).join("")+'</ul>'+
+  '<button class="btn" data-act="addk" data-i="'+i+'">Contratar</button></div>';
+}).join("");
+
+var opts = D.estados.map(function(s){return '<option>'+s+'</option>'}).join("");
+$("#pe").innerHTML = opts; $("#ce").innerHTML = opts;
+
+// ===== Carrito =====
+function add(it){
+  var f = cart.filter(function(x){return x.k === it.k})[0];
+  if (f) f.q++; else { it.q = it.min || 1; cart.push(it); }
+  draw(); toast();
+}
+function unit(x){ return x.p }
+function draw(){
+  var total = 0, n = 0;
+  $("#items").innerHTML = cart.map(function(x,i){
+    var u = unit(x); total += u * x.q; n += x.q;
+    return '<div class="row"><div><b>'+x.n+'</b><div class="small">'+eur(u)+' c/u'+(x.min>1?' · mínimo '+x.min:'')+(x.note?' · '+x.note:'')+'</div></div>'+
+    '<div class="qty"><button data-act="dec" data-i="'+i+'">−</button> '+x.q+' <button data-act="inc" data-i="'+i+'">+</button></div></div>';
+  }).join("") || '<p class="small">Tu carrito está vacío.</p>';
+  $("#tot").innerHTML = '<b>'+eur(total)+'</b>';
+  $("#cnt").textContent = n; window.__total = total;
+}
+function toast(){ var b = document.querySelector(".cartbtn"); b.style.transform = "scale(1.12)"; setTimeout(function(){b.style.transform=""},180) }
+function prod(id){ return D.prods.filter(function(p){return p.id == id})[0] }
+function wa(t){ window.open("https://wa.me/"+D.wa+"?text="+encodeURIComponent(t), "_blank") }
+
+document.addEventListener("click", function(e){
+  var el = e.target.closest("[data-act]"); if (!el) return;
+  var a = el.dataset.act, i = +el.dataset.i, p;
+  if (a === "mode") setMode(el.dataset.m);
+  else if (a === "open") $("#drawer").classList.add("open");
+  else if (a === "close") $("#drawer").classList.remove("open");
+  else if (a === "addp") { p = prod(el.dataset.id); add({k:"p"+p.id,n:p.n,p:p.p,min:p.min||1,note:p.min?"":"mínimo por confirmar"}); }
+  else if (a === "modo") {
+    modo = el.dataset.m;
+    document.querySelectorAll("#modos .pill").forEach(function(b){ b.classList.toggle("on", b.dataset.m === modo) });
+  }
+  else if (a === "addd") {
+    p = prod($("#colprod").value); var c = D.cols[i];
+    add({k:"d"+i+p.id+modo,n:c.n+" · "+p.n,p:p.p,min:p.min||1,note:(modo==="revender"?"para revender":"solo imprimir")+(p.min?"":" · mínimo por confirmar")});
+  }
+  else if (a === "addt") {
+    var t = D.tpls[i], files = $("#f"+i).files.length;
+    if (files < t.f) { alert("Esta plantilla necesita "+t.f+" foto"+(t.f>1?"s":"")+". Selecciónalas primero."); return; }
+    p = prod(1);
+    add({k:"t"+i,n:"Conmemorativo "+t.n+" · "+p.n,p:p.p,min:p.min||1,note:files+" foto(s)"});
+  }
+  else if (a === "addk") { var k = D.pkgs[i]; add({k:"k"+i,n:k.n,p:k.p,min:1}); }
+  else if (a === "inc") { cart[i].q++; draw(); }
+  else if (a === "dec") { cart[i].q--; if (cart[i].q < (cart[i].min||1)) cart.splice(i,1); draw(); }
+  else if (a === "send") {
+    if (!cart.length) return;
+    var l = cart.map(function(x){return "• "+x.q+" x "+x.n+(x.note?" ("+x.note+")":"")+" — "+eur(unit(x)*x.q)}).join("\n");
+    wa("Hola, quiero hacer un pedido en Vortex Visual:\n"+l+"\nTotal: "+eur(window.__total)+"\nPago: "+$("#pay").selectedOptions[0].text+
+      "\nNombre: "+$("#cn").value+"\nTeléfono: "+$("#ct").value+"\nEnvío: "+$("#cc").value+", "+$("#ce").value);
+  }
+  else if (a === "pop") {
+    if (!$("#pn").value || !$("#pt").value || !$("#pc").value) { alert("Completa nombre, teléfono y ciudad."); return; }
+    wa("Cotización material POP (Venezuela)\nNombre: "+$("#pn").value+"\nTeléfono: "+$("#pt").value+"\nUbicación: "+$("#pc").value+", "+$("#pe").value+
+      "\nRIF/CI: "+($("#pr").value||"—")+"\nMaterial: "+$("#pm").value+"\nCantidad: "+$("#pq").value+"\nArte: "+$("#pa").value+"\nComentarios: "+($("#pk").value||"—"));
+  }
+});
+$("#pay").addEventListener("change", function(){ $("#payinfo").textContent = D.pay[this.value] });
+$("#payinfo").textContent = D.pay.pm;
+$("#wacomp").href = "https://wa.me/" + D.wa + "?text=" + encodeURIComponent("Hola Vortex Visual, ya realicé el pago de mi pedido. Adjunto el comprobante.");
+var fb = function(t, ok){ var a = document.createElement("textarea"); a.value = t; a.style.cssText = "position:fixed;opacity:0"; document.body.appendChild(a); a.select(); try { document.execCommand("copy"); ok(); } catch(e) {} document.body.removeChild(a); };
+document.querySelectorAll("[data-copy]").forEach(function(b){
+  b.addEventListener("click", function(){
+    var t = b.getAttribute("data-copy"), o = b.textContent;
+    var ok = function(){ b.textContent = "Copiado ✓"; b.classList.add("done"); setTimeout(function(){ b.textContent = o; b.classList.remove("done"); }, 1800); };
+    try { navigator.clipboard.writeText(t).then(ok, function(){ fb(t, ok); }); } catch(e) { fb(t, ok); }
+  });
+});
+$("#drawer").addEventListener("click", function(e){ if (e.target === this) this.classList.remove("open") });
+draw();
+</script>
+</body>
+</html>
